@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basketball Stats</title>
+<meta name="theme-color" content="#0E1922">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Stats">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap');
+
+:root{
+  --court:#0E1922; --slate:#152430; --panel:#182936; --line:#273B4B;
+  --bulb:#FFB020; --chalk:#E9EFF4; --mute:#8CA4B8; --win:#4FD18B; --loss:#F0705A;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:var(--court);color:var(--chalk);
+  font-family:'Barlow',system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%;}
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);}
+h1,h2,h3,p,ul{margin:0;} ul{list-style:none;padding:0;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:2px solid var(--bulb);outline-offset:2px;}
+#app{min-height:100vh;padding:20px 18px 40px;}
+
+.hp-head{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;
+  padding-bottom:16px;border-bottom:1px solid var(--line);}
+.hp-ident{display:flex;gap:14px;align-items:center;}
+.hp-jersey{font-family:'Anton',Impact,sans-serif;font-size:34px;line-height:1;color:var(--court);
+  background:var(--chalk);width:58px;height:58px;display:flex;align-items:center;justify-content:center;border-radius:3px;}
+.hp-name{font-family:'Anton',Impact,sans-serif;font-size:clamp(26px,5vw,40px);line-height:1;text-transform:uppercase;}
+.hp-team{color:var(--mute);font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-top:5px;}
+.hp-linkbtn{color:var(--bulb);font-size:13px;letter-spacing:.04em;text-decoration:underline;
+  text-underline-offset:3px;margin-left:10px;padding:0;}
+.hp-linkbtn.danger{color:var(--loss);margin-left:0;}
+.hp-linkbtn.seed{display:inline-block;margin:16px 0 0;}
+.hp-seasonbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+.hp-select{background:var(--slate);color:var(--chalk);border:1px solid var(--line);border-radius:3px;
+  padding:9px 12px;font-family:'Barlow Condensed',sans-serif;font-size:16px;letter-spacing:.05em;text-transform:uppercase;}
+.hp-select.sm{padding:6px 10px;font-size:14px;}
+.hp-ghostbtn{border:1px solid var(--line);border-radius:3px;padding:9px 13px;color:var(--mute);
+  font-family:'Barlow Condensed',sans-serif;font-size:15px;letter-spacing:.07em;text-transform:uppercase;}
+.hp-ghostbtn:hover{color:var(--chalk);border-color:var(--mute);}
+.hp-ghostbtn.sm{padding:6px 10px;font-size:13px;}
+.hp-add{background:var(--bulb);color:#1A1204;border-radius:3px;padding:10px 18px;font-weight:700;
+  font-family:'Barlow Condensed',sans-serif;font-size:16px;letter-spacing:.08em;text-transform:uppercase;}
+.hp-add:hover{filter:brightness(1.08);}
+.hp-add:disabled{opacity:.4;cursor:not-allowed;}
+.hp-add.lg{padding:14px 26px;font-size:18px;}
+.hp-add.sm{padding:6px 12px;font-size:13px;}
+.hp-danger{background:var(--loss);color:#200905;border-radius:3px;padding:8px 14px;font-weight:700;
+  font-family:'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;}
+
+.hp-board{margin-top:22px;background:linear-gradient(180deg,#101E29,#0B141C);border:1px solid var(--line);
+  border-radius:6px;padding:16px 18px 20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.04);}
+.hp-board-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:16px;}
+.hp-eyebrow{font-family:'Barlow Condensed',sans-serif;letter-spacing:.22em;text-transform:uppercase;
+  font-size:13px;color:var(--bulb);}
+.hp-record{font-family:'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase;
+  font-size:13px;color:var(--mute);}
+.hp-board-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:14px 8px;}
+.hp-bulb{text-align:center;}
+.hp-digits{position:relative;display:inline-block;font-family:'Anton',Impact,sans-serif;
+  font-variant-numeric:tabular-nums;font-size:34px;line-height:1;}
+.hp-bulb.big .hp-digits{font-size:46px;}
+.hp-ghost{position:absolute;inset:0;color:var(--bulb);opacity:.09;}
+.hp-lit{position:relative;color:var(--bulb);text-shadow:0 0 14px rgba(255,176,32,.35);}
+.hp-bulb-label{display:block;margin-top:7px;font-family:'Barlow Condensed',sans-serif;font-size:12px;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--mute);}
+
+.hp-tabs{display:flex;gap:6px;align-items:center;margin:22px 0 14px;flex-wrap:wrap;}
+.hp-tabs.sub{margin:4px 0 12px;border-bottom:1px solid var(--line);}
+.hp-tab{font-family:'Barlow Condensed',sans-serif;font-size:16px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--mute);padding:9px 14px;border-bottom:2px solid transparent;}
+.hp-tab.on{color:var(--chalk);border-bottom-color:var(--bulb);}
+.hp-tabs .hp-add{margin-left:auto;}
+
+.hp-main{display:flex;flex-direction:column;gap:16px;}
+.hp-cols{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;}
+.hp-panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px 18px;}
+.hp-panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;}
+.hp-panel-head h2{font-family:'Barlow Condensed',sans-serif;font-size:15px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--chalk);font-weight:600;}
+.hp-hint{color:var(--mute);font-size:13px;}
+.hp-error{color:var(--loss);font-size:14px;}
+
+.hp-next{display:grid;grid-template-columns:1.6fr 1fr;border:1px solid var(--bulb);border-radius:6px;
+  background:linear-gradient(180deg,rgba(255,176,32,.08),rgba(255,176,32,.02));overflow:hidden;}
+.hp-next-main{padding:16px 18px 18px;}
+.hp-next-opp{font-family:'Anton',Impact,sans-serif;font-size:clamp(24px,4vw,34px);text-transform:uppercase;
+  line-height:1.05;margin-top:8px;}
+.hp-next-when{font-size:15px;margin-top:4px;}
+.hp-next-meta{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px;color:var(--mute);font-size:13px;
+  letter-spacing:.06em;text-transform:uppercase;font-family:'Barlow Condensed',sans-serif;}
+.hp-flag{color:var(--bulb);}
+.hp-next-btns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;}
+.hp-next-rest{border-left:1px solid var(--line);padding:16px 18px;background:rgba(14,25,34,.5);}
+.hp-next-rest ul{margin-top:10px;display:flex;flex-direction:column;gap:2px;}
+.hp-next-rest button{width:100%;display:grid;grid-template-columns:52px 1fr auto;gap:8px;align-items:baseline;
+  text-align:left;padding:6px 0;font-size:14px;border-bottom:1px solid rgba(39,59,75,.6);}
+.hp-next-rest button:hover{color:var(--bulb);}
+.hp-next-rest b{font-family:'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--mute);font-weight:600;}
+.hp-next-rest em{font-style:normal;font-size:12px;color:var(--mute);}
+
+.hp-chart{position:relative;}
+.hp-svg{width:100%;height:180px;display:block;}
+.hp-bar{fill:#2E4759;cursor:pointer;}
+.hp-bar:hover,.hp-bar.on{fill:var(--bulb);}
+.hp-mean{stroke:var(--mute);stroke-width:1;stroke-dasharray:4 5;opacity:.5;vector-effect:non-scaling-stroke;}
+.hp-chart-foot{display:flex;justify-content:space-between;margin-top:10px;color:var(--mute);
+  font-family:'Barlow Condensed',sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;}
+.hp-tip{position:absolute;top:-6px;transform:translateX(-50%);background:var(--court);border:1px solid var(--bulb);
+  border-radius:3px;padding:6px 10px;font-size:13px;white-space:nowrap;pointer-events:none;z-index:5;}
+.hp-tip span{display:block;color:var(--mute);font-size:12px;}
+
+.hp-bests{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;}
+.hp-best{width:100%;text-align:left;background:var(--slate);border:1px solid var(--line);border-radius:4px;
+  padding:10px 12px;display:block;}
+.hp-best:hover{border-color:var(--bulb);}
+.hp-best-val{font-family:'Anton',Impact,sans-serif;font-size:26px;line-height:1;color:var(--chalk);}
+.hp-best-lab{display:block;font-family:'Barlow Condensed',sans-serif;font-size:12px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--bulb);margin-top:3px;}
+.hp-best-meta{display:block;font-size:12px;color:var(--mute);margin-top:2px;}
+.hp-milestones{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;padding-top:12px;
+  border-top:1px solid var(--line);color:var(--mute);font-size:13px;}
+.hp-milestones b{color:var(--chalk);font-family:'Anton',Impact,sans-serif;font-size:16px;margin-right:3px;}
+
+.hp-shoot{display:flex;flex-direction:column;gap:12px;}
+.hp-shotrow{display:grid;grid-template-columns:130px 1fr 58px 72px;gap:12px;align-items:center;}
+.hp-shotlab{font-family:'Barlow Condensed',sans-serif;font-size:14px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mute);}
+.hp-track{height:10px;background:var(--slate);border:1px solid var(--line);border-radius:2px;overflow:hidden;}
+.hp-fill{height:100%;background:var(--bulb);}
+.hp-shotnum{font-family:'Anton',Impact,sans-serif;font-size:18px;text-align:right;}
+.hp-shotraw{color:var(--mute);font-size:13px;}
+
+.hp-scroll{overflow-x:auto;}
+.hp-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;}
+.hp-table th{font-family:'Barlow Condensed',sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--mute);font-weight:600;text-align:right;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap;}
+.hp-table td{text-align:right;padding:8px;border-bottom:1px solid rgba(39,59,75,.5);white-space:nowrap;}
+.hp-table th.lead,.hp-table td.lead{text-align:left;color:var(--chalk);font-family:'Barlow Condensed',sans-serif;
+  letter-spacing:.08em;text-transform:uppercase;}
+.hp-avgrow td{color:var(--bulb);}
+
+.hp-log{display:flex;flex-direction:column;}
+.hp-logitem{border-bottom:1px solid var(--line);}
+.hp-logitem.open{background:rgba(255,176,32,.04);}
+.hp-logrow{width:100%;display:grid;grid-template-columns:64px 1fr 92px auto;gap:12px;align-items:center;
+  padding:12px 6px;text-align:left;}
+.hp-logrow:hover{background:rgba(255,255,255,.03);}
+.hp-schedrow{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 6px;}
+.hp-schedbtns{display:flex;gap:8px;}
+.hp-logdate{font-family:'Barlow Condensed',sans-serif;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--mute);font-size:14px;}
+.hp-logopp{font-weight:600;}
+.hp-where{color:var(--mute);margin-right:6px;font-weight:400;}
+.hp-seasontag{display:block;font-style:normal;font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--mute);font-weight:400;margin-top:2px;}
+.hp-res{font-family:'Barlow Condensed',sans-serif;font-size:15px;letter-spacing:.06em;}
+.hp-res.W{color:var(--win);} .hp-res.L{color:var(--loss);} .hp-res.T{color:var(--mute);}
+.hp-logline{color:var(--mute);font-size:14px;text-align:right;}
+.hp-logline b{color:var(--chalk);font-family:'Anton',Impact,sans-serif;font-size:16px;font-weight:400;}
+.hp-logdetail{padding:4px 6px 16px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;}
+.hp-notes{color:var(--mute);font-size:14px;font-style:italic;}
+
+.hp-empty{text-align:center;padding:56px 20px;border:1px dashed var(--line);border-radius:6px;}
+.hp-empty-title{font-family:'Anton',Impact,sans-serif;font-size:26px;text-transform:uppercase;}
+.hp-empty-sub{color:var(--mute);margin:8px auto 20px;max-width:440px;}
+.hp-empty-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+
+.hp-overlay{position:fixed;inset:0;background:rgba(6,12,17,.78);display:flex;align-items:center;
+  justify-content:center;padding:18px;z-index:50;overflow-y:auto;}
+.hp-sheet,.hp-modal{background:var(--slate);border:1px solid var(--line);border-radius:8px;width:100%;
+  max-width:760px;max-height:92vh;display:flex;flex-direction:column;}
+.hp-modal{max-width:520px;padding:20px;gap:14px;}
+.hp-modal h2,.hp-sheet-head h2{font-family:'Anton',Impact,sans-serif;font-size:22px;text-transform:uppercase;}
+.hp-sheet-head{display:flex;align-items:center;gap:14px;padding:16px 20px;border-bottom:1px solid var(--line);}
+.hp-livepts{margin-left:auto;font-family:'Barlow Condensed',sans-serif;letter-spacing:.14em;
+  text-transform:uppercase;font-size:13px;color:var(--mute);}
+.hp-livepts span{font-family:'Anton',Impact,sans-serif;font-size:28px;color:var(--bulb);margin-right:6px;}
+.hp-x{font-size:18px;color:var(--mute);padding:4px 6px;}
+.hp-sheet-body{padding:18px 20px;overflow-y:auto;display:flex;flex-direction:column;gap:16px;}
+.hp-sheet-foot,.hp-modal-foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 20px;
+  border-top:1px solid var(--line);}
+.hp-modal-foot{padding:14px 0 0;}
+.hp-foot-actions{margin-left:auto;display:flex;gap:10px;}
+.hp-confirm{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--loss);}
+
+.hp-fieldgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;}
+.hp-field{display:flex;flex-direction:column;gap:5px;}
+.hp-field.full{width:100%;}
+.hp-field > span{font-family:'Barlow Condensed',sans-serif;font-size:12px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--mute);}
+.hp-field input,.hp-field select,.hp-field textarea{background:var(--court);border:1px solid var(--line);
+  border-radius:3px;color:var(--chalk);padding:10px;font-family:'Barlow',sans-serif;font-size:16px;width:100%;}
+.hp-sub{font-family:'Barlow Condensed',sans-serif;font-size:14px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--bulb);border-top:1px solid var(--line);padding-top:14px;}
+.hp-toggle{display:flex;align-items:center;gap:10px;background:var(--court);border:1px solid var(--line);
+  border-radius:4px;padding:12px;font-size:14px;cursor:pointer;}
+.hp-toggle input{width:18px;height:18px;accent-color:var(--bulb);}
+
+.hp-drop{border:1px dashed var(--line);border-radius:6px;padding:34px 18px;text-align:center;color:var(--mute);
+  cursor:pointer;background:var(--court);}
+.hp-drop:hover{border-color:var(--bulb);color:var(--chalk);}
+.hp-drop b{color:var(--bulb);}
+.hp-preview{display:flex;flex-direction:column;gap:6px;max-height:280px;overflow-y:auto;}
+.hp-preview li{display:grid;grid-template-columns:24px 130px 1.4fr 92px 92px 82px;gap:6px;align-items:center;}
+.hp-preview li.off{opacity:.4;}
+.hp-preview input[type=checkbox]{width:18px;height:18px;accent-color:var(--bulb);}
+.hp-preview input,.hp-preview select{background:var(--court);border:1px solid var(--line);border-radius:3px;
+  color:var(--chalk);padding:7px;font-family:'Barlow',sans-serif;font-size:14px;width:100%;}
+
+.hp-shotgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;}
+.hp-shotentry{background:var(--court);border:1px solid var(--line);border-radius:5px;padding:12px;}
+.hp-shotentry-head{display:flex;justify-content:space-between;align-items:baseline;
+  font-family:'Barlow Condensed',sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);}
+.hp-shotentry-head b{font-family:'Anton',Impact,sans-serif;font-size:20px;color:var(--chalk);font-weight:400;}
+.hp-shotbtns{display:flex;gap:8px;margin:10px 0;}
+.hp-make,.hp-miss{flex:1;border-radius:3px;padding:12px 0;font-family:'Barlow Condensed',sans-serif;
+  font-size:16px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;}
+.hp-make{background:var(--bulb);color:#1A1204;}
+.hp-miss{background:var(--slate);border:1px solid var(--line);color:var(--mute);}
+.hp-make:active{transform:scale(.97);}
+.hp-miss:active{transform:scale(.97);}
+.hp-shotinputs{display:flex;gap:8px;}
+.hp-shotinputs label{flex:1;display:flex;flex-direction:column;gap:3px;}
+.hp-shotinputs span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);}
+.hp-shotinputs input{background:var(--slate);border:1px solid var(--line);border-radius:3px;color:var(--chalk);
+  padding:7px;font-family:'Barlow',sans-serif;font-size:16px;width:100%;}
+
+.hp-stepgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;}
+.hp-stepper{background:var(--court);border:1px solid var(--line);border-radius:5px;padding:10px;}
+.hp-steplab{font-family:'Barlow Condensed',sans-serif;font-size:12px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--mute);}
+.hp-steprow{display:flex;align-items:center;gap:6px;margin-top:7px;}
+.hp-steprow button{width:40px;height:40px;border:1px solid var(--line);border-radius:3px;background:var(--slate);
+  font-size:19px;line-height:1;color:var(--chalk);}
+.hp-steprow button:active{border-color:var(--bulb);color:var(--bulb);}
+.hp-steprow input{flex:1;min-width:0;background:transparent;border:none;color:var(--chalk);
+  font-family:'Anton',Impact,sans-serif;font-size:22px;text-align:center;padding:0;}
+
+.hp-backup{display:flex;gap:10px;flex-wrap:wrap;}
+.hp-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:26px;padding-top:14px;
+  border-top:1px solid var(--line);color:var(--mute);font-size:13px;}
+.hp-toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--bulb);color:#1A1204;
+  padding:10px 18px;border-radius:3px;font-weight:600;font-size:14px;z-index:60;max-width:90vw;text-align:center;}
+
+@media (max-width:720px){
+  #app{padding:16px 12px 32px;}
+  .hp-cols{grid-template-columns:1fr;}
+  .hp-next{grid-template-columns:1fr;}
+  .hp-next-rest{border-left:none;border-top:1px solid var(--line);}
+  .hp-board-grid{grid-template-columns:repeat(4,1fr);gap:14px 4px;}
+  .hp-bulb .hp-digits{font-size:26px;} .hp-bulb.big .hp-digits{font-size:32px;}
+  .hp-logrow{grid-template-columns:56px 1fr;grid-template-areas:"date opp" "res line";}
+  .hp-logdate{grid-area:date;} .hp-logopp{grid-area:opp;}
+  .hp-res{grid-area:res;} .hp-logline{grid-area:line;text-align:left;}
+  .hp-schedrow{grid-template-columns:56px 1fr;}
+  .hp-schedbtns{grid-column:1/-1;}
+  .hp-shotrow{grid-template-columns:1fr 52px 62px;}
+  .hp-shotlab{grid-column:1/-1;}
+  .hp-tabs .hp-add{margin-left:0;}
+  .hp-preview li{grid-template-columns:24px 1fr 1fr;}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="modals"></div>
+<script>
+"use strict";
+
+/* ============================ the shape of a game ============================ */
+var BLANK = {
+  date:"", opponent:"", where:"home",
+  time:"", arrive:"", location:"", court:"", jersey:"", info:"",
+  played:true, teamScore:"", oppScore:"", min:"",
+  fg2m:0, fg2a:0, fg3m:0, fg3a:0, ftm:0, fta:0,
+  oreb:0, dreb:0, ast:0, stl:0, blk:0, tov:0, pf:0, notes:""
+};
+
+var state = { player:{name:"",team:"",number:""}, seasons:[], games:[] };
+var ui = { seasonId:"all", view:"dashboard", openLog:null, chartStat:"pts", ready:false };
+
+/* ============================ server ============================ */
+function api(path, body){
+  return fetch(path, {
+    method: body ? "POST" : "GET",
+    headers: {"content-type":"application/json"},
+    credentials: "same-origin",
+    body: body ? JSON.stringify(body) : undefined
+  }).then(function(res){
+    return res.json().catch(function(){ return {}; }).then(function(data){
+      if(!res.ok){
+        var err = new Error(data.error || "Something went wrong.");
+        err.status = res.status;
+        throw err;
+      }
+      return data;
+    });
+  });
+}
+
+/* Every change writes through this. The screen already shows the change,
+   so a failure means telling the truth and pulling the server copy back. */
+function push(action, payload){
+  return api("/api/save", {action:action, payload:payload}).catch(function(e){
+    if(e.status===401){ showLogin("Your session expired. Sign in again."); return; }
+    toast("Not saved: "+e.message);
+    return loadState();
+  });
+}
+
+function loadState(){
+  return api("/api/state").then(function(d){
+    state.player = d.player || {name:"",team:"",number:""};
+    state.seasons = d.seasons || [];
+    state.games = (d.games||[]).map(function(g){
+      var out = Object.assign({}, BLANK, g);
+      out.played = g.played !== false;
+      return out;
+    });
+    if(ui.seasonId!=="all" && !state.seasons.some(function(s){return s.id===ui.seasonId;})){
+      ui.seasonId = state.seasons.length ? state.seasons[state.seasons.length-1].id : "all";
+    }
+    ui.ready = true;
+    render();
+  });
+}
+
+/* ============================ helpers ============================ */
+function n(v){ var x = typeof v==="number"?v:parseFloat(v); return isNaN(x)?0:x; }
+function pts(g){ return 2*n(g.fg2m) + 3*n(g.fg3m) + n(g.ftm); }
+function fgm(g){ return n(g.fg2m)+n(g.fg3m); }
+function fga(g){ return n(g.fg2a)+n(g.fg3a); }
+function reb(g){ return n(g.oreb)+n(g.dreb); }
+function pctOf(m,a){ return a>0 ? (m/a)*100 : null; }
+function fmtPct(v){ return v===null ? "—" : v.toFixed(1); }
+function avg(t,gp){ return gp>0 ? t/gp : 0; }
+function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,8); }
+function todayISO(){
+  var d=new Date();
+  return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+}
+function esc(s){
+  return String(s==null?"":s).replace(/[&<>"']/g, function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+  });
+}
+function fmtDate(iso){
+  if(!iso) return "—";
+  var p = iso.split("-").map(Number);
+  return new Date(p[0], (p[1]||1)-1, p[2]||1).toLocaleDateString(undefined,{month:"short",day:"numeric"});
+}
+function fmtDateLong(iso){
+  if(!iso) return "Date TBD";
+  var p = iso.split("-").map(Number);
+  return new Date(p[0], (p[1]||1)-1, p[2]||1).toLocaleDateString(undefined,
+    {weekday:"long",month:"long",day:"numeric"});
+}
+function daysAway(iso){
+  if(!iso) return null;
+  var p = iso.split("-").map(Number);
+  var then = new Date(p[0], (p[1]||1)-1, p[2]||1);
+  var now = new Date(); now.setHours(0,0,0,0);
+  return Math.round((then-now)/86400000);
+}
+
+function aggregate(games){
+  var t = { gp:games.length, pts:0, fgm:0, fga:0, fg3m:0, fg3a:0, ftm:0, fta:0,
+    oreb:0, dreb:0, reb:0, ast:0, stl:0, blk:0, tov:0, pf:0, min:0,
+    w:0, l:0, t:0, dd:0, td:0 };
+  games.forEach(function(g){
+    t.pts+=pts(g); t.fgm+=fgm(g); t.fga+=fga(g);
+    t.fg3m+=n(g.fg3m); t.fg3a+=n(g.fg3a); t.ftm+=n(g.ftm); t.fta+=n(g.fta);
+    t.oreb+=n(g.oreb); t.dreb+=n(g.dreb); t.reb+=reb(g);
+    t.ast+=n(g.ast); t.stl+=n(g.stl); t.blk+=n(g.blk);
+    t.tov+=n(g.tov); t.pf+=n(g.pf); t.min+=n(g.min);
+    var ts = g.teamScore===""?null:n(g.teamScore);
+    var os = g.oppScore===""?null:n(g.oppScore);
+    if(ts!==null && os!==null){ if(ts>os) t.w++; else if(ts<os) t.l++; else t.t++; }
+    var cats = [pts(g),reb(g),n(g.ast),n(g.stl),n(g.blk)].filter(function(v){return v>=10;}).length;
+    if(cats>=3) t.td++; else if(cats>=2) t.dd++;
+  });
+  return t;
+}
+
+var BEST_CATS = [
+  {key:"pts", label:"Points", get:pts},
+  {key:"reb", label:"Rebounds", get:reb},
+  {key:"ast", label:"Assists", get:function(g){return n(g.ast);}},
+  {key:"stl", label:"Steals", get:function(g){return n(g.stl);}},
+  {key:"blk", label:"Blocks", get:function(g){return n(g.blk);}},
+  {key:"fg3m", label:"Threes made", get:function(g){return n(g.fg3m);}}
+];
+var CHART_STATS = [
+  {key:"pts", label:"Points", get:pts},
+  {key:"reb", label:"Rebounds", get:reb},
+  {key:"ast", label:"Assists", get:function(g){return n(g.ast);}},
+  {key:"stl", label:"Steals", get:function(g){return n(g.stl);}},
+  {key:"blk", label:"Blocks", get:function(g){return n(g.blk);}},
+  {key:"fg3m", label:"Threes", get:function(g){return n(g.fg3m);}}
+];
+
+var ROCKETS = {
+  season:"2026 Summer · JR04 Rockets",
+  team:"JR04 – Rockets",
+  location:"Paloma Valley High School",
+  games:[
+    ["2026-07-11","JR05 - Pelicans","home","4:45 PM","4:05 PM","Court 2","White","Opening Day"],
+    ["2026-07-18","JR02 - Trail Blazers","away","3:25 PM","2:55 PM","Court 2","Black",""],
+    ["2026-07-25","JR01 - Suns","home","4:45 PM","4:15 PM","Court 1","White",""],
+    ["2026-08-01","JR06 - Sonics","home","4:45 PM","4:15 PM","Court 1","White",""],
+    ["2026-08-08","JR03 - Spurs","away","4:45 PM","4:15 PM","Court 2","Black","Photo Day"],
+    ["2026-08-15","JR05 - Pelicans","away","3:25 PM","2:55 PM","Court 2","Black",""],
+    ["2026-08-22","TBD","home","","","","","Championship"]
+  ]
+};
+
+/* ============================ derived ============================ */
+function scoped(){
+  return ui.seasonId==="all" ? state.games : state.games.filter(function(g){ return g.seasonId===ui.seasonId; });
+}
+function playedGames(){
+  return scoped().filter(function(g){return g.played;})
+    .sort(function(a,b){ return a.date<b.date?1:(a.date>b.date?-1:0); });
+}
+function upcomingGames(){
+  return scoped().filter(function(g){return !g.played;})
+    .sort(function(a,b){ return a.date>b.date?1:(a.date<b.date?-1:0); });
+}
+function seasonNameOf(id){
+  if(id==="all") return "All seasons";
+  var s = state.seasons.filter(function(x){return x.id===id;})[0];
+  return s ? s.name : "Season";
+}
+function gameById(id){ return state.games.filter(function(g){return g.id===id;})[0]; }
+
+/* ============================ render ============================ */
+var app = document.getElementById("app");
+var modals = document.getElementById("modals");
+
+function render(){
+  if(!ui.ready) return;
+  var played = playedGames(), upcoming = upcomingGames(), all = scoped();
+  var t = aggregate(played);
+  var body = all.length===0 ? emptyHTML()
+    : (ui.view==="dashboard" ? dashboardHTML(played, upcoming, t) : logHTML(played, upcoming));
+  app.innerHTML = headerHTML() + boardHTML(t, upcoming.length) + tabsHTML(upcoming.length) + body + footHTML();
+}
+
+function headerHTML(){
+  var p = state.player;
+  var opts = ['<option value="all"'+(ui.seasonId==="all"?" selected":"")+'>All seasons</option>'];
+  state.seasons.forEach(function(s){
+    opts.push('<option value="'+esc(s.id)+'"'+(ui.seasonId===s.id?" selected":"")+'>'+esc(s.name)+'</option>');
+  });
+  return '<header class="hp-head">'+
+    '<div class="hp-ident">'+
+      '<div class="hp-jersey">'+esc(p.number||"00")+'</div>'+
+      '<div><h1 class="hp-name">'+esc(p.name||"Add player name")+'</h1>'+
+      '<p class="hp-team">'+esc(p.team||"No team set")+
+      '<button class="hp-linkbtn" data-act="settings">Edit</button></p></div>'+
+    '</div>'+
+    '<div class="hp-seasonbar">'+
+      '<select class="hp-select" data-act="season-pick" aria-label="Season">'+opts.join("")+'</select>'+
+      '<button class="hp-ghostbtn" data-act="season-new">+ Season</button>'+
+      (ui.seasonId!=="all" ? '<button class="hp-ghostbtn" data-act="season-edit">Manage</button>' : '')+
+    '</div></header>';
+}
+
+function bulb(label, value, big){
+  var ghost = String(value).replace(/[0-9]/g,"8");
+  return '<div class="hp-bulb'+(big?" big":"")+'"><div class="hp-digits">'+
+    '<span class="hp-ghost" aria-hidden="true">'+esc(ghost)+'</span>'+
+    '<span class="hp-lit">'+esc(value)+'</span></div>'+
+    '<span class="hp-bulb-label">'+esc(label)+'</span></div>';
+}
+
+function boardHTML(t, upcomingCount){
+  return '<section class="hp-board" aria-label="Season averages">'+
+    '<div class="hp-board-head"><span class="hp-eyebrow">'+esc(seasonNameOf(ui.seasonId))+'</span>'+
+    '<span class="hp-record">'+t.w+"–"+t.l+(t.t?"–"+t.t:"")+" · "+t.gp+" played"+
+      (upcomingCount?" · "+upcomingCount+" scheduled":"")+'</span></div>'+
+    '<div class="hp-board-grid">'+
+      bulb("PPG", avg(t.pts,t.gp).toFixed(1), true)+
+      bulb("RPG", avg(t.reb,t.gp).toFixed(1), true)+
+      bulb("APG", avg(t.ast,t.gp).toFixed(1), true)+
+      bulb("SPG", avg(t.stl,t.gp).toFixed(1))+
+      bulb("BPG", avg(t.blk,t.gp).toFixed(1))+
+      bulb("FG%", fmtPct(pctOf(t.fgm,t.fga)))+
+      bulb("3P%", fmtPct(pctOf(t.fg3m,t.fg3a)))+
+      bulb("FT%", fmtPct(pctOf(t.ftm,t.fta)))+
+    '</div></section>';
+}
+
+function tabsHTML(upcomingCount){
+  return '<nav class="hp-tabs">'+
+    '<button class="hp-tab'+(ui.view==="dashboard"?" on":"")+'" data-act="view" data-view="dashboard">Dashboard</button>'+
+    '<button class="hp-tab'+(ui.view==="log"?" on":"")+'" data-act="view" data-view="log">Games'+
+      (upcomingCount?" ("+upcomingCount+" upcoming)":"")+'</button>'+
+    '<button class="hp-ghostbtn" data-act="import">Upload schedule</button>'+
+    '<button class="hp-add" data-act="game-new">+ Add game</button></nav>';
+}
+
+function emptyHTML(){
+  return '<div class="hp-empty"><p class="hp-empty-title">The book is blank.</p>'+
+    '<p class="hp-empty-sub">Upload a photo of the team schedule and every game gets filled in for you, '+
+    'or start logging one game at a time.</p>'+
+    '<div class="hp-empty-btns"><button class="hp-add lg" data-act="import">Upload a schedule</button>'+
+    '<button class="hp-ghostbtn" data-act="game-new">Add one game</button></div>'+
+    (state.seasons.length ? "" :
+      '<button class="hp-linkbtn seed" data-act="seed">Or load the JR04 Rockets summer schedule</button>')+
+    '</div>';
+}
+
+function footHTML(){
+  return '<footer class="hp-foot"><span>'+
+    '<button class="hp-linkbtn" data-act="settings" style="margin-left:0">Settings &amp; backup</button>'+
+    '<button class="hp-linkbtn" data-act="signout">Sign out</button>'+
+    '</span><span>Saved to the database. Same stats on every device.</span></footer>';
+}
+
+/* ---------------------------- dashboard ---------------------------- */
+function dashboardHTML(played, upcoming, t){
+  var next = upcoming.filter(function(g){ return !g.date || daysAway(g.date) >= 0; })[0] || null;
+  var html = '<main class="hp-main">';
+  if(next) html += nextGameHTML(next, upcoming.filter(function(g){return g.id!==next.id;}));
+
+  if(played.length===0){
+    html += '<section class="hp-panel"><p class="hp-hint">No stats yet. '+
+      'After a game, open it from the schedule and tap Enter stats.</p></section>';
+    return html + '</main>';
+  }
+
+  var chrono = played.slice().reverse();
+  var cat = CHART_STATS.filter(function(c){return c.key===ui.chartStat;})[0] || CHART_STATS[0];
+
+  html += '<div class="hp-cols"><section class="hp-panel"><div class="hp-panel-head"><h2>Game by game</h2>'+
+    '<select class="hp-select sm" data-act="chart-stat">'+
+      CHART_STATS.map(function(c){
+        return '<option value="'+c.key+'"'+(c.key===ui.chartStat?" selected":"")+'>'+c.label+'</option>';
+      }).join("")+
+    '</select></div>'+ chartHTML(chrono, cat) +'</section>';
+
+  html += '<section class="hp-panel"><div class="hp-panel-head"><h2>Season bests</h2></div><ul class="hp-bests">';
+  BEST_CATS.forEach(function(c){
+    var best = null;
+    played.forEach(function(g){ var v=c.get(g); if(!best || v>best.v) best={v:v,g:g}; });
+    html += '<li><button class="hp-best" data-act="open-game" data-id="'+(best?esc(best.g.id):"")+'">'+
+      '<span class="hp-best-val">'+(best?best.v:0)+'</span>'+
+      '<span class="hp-best-lab">'+c.label+'</span>'+
+      '<span class="hp-best-meta">'+(best ? "vs "+esc(best.g.opponent||"—")+" · "+fmtDate(best.g.date) : "—")+
+      '</span></button></li>';
+  });
+  html += '</ul><div class="hp-milestones">'+
+    '<span><b>'+t.dd+'</b> double-doubles</span>'+
+    '<span><b>'+t.td+'</b> triple-doubles</span>'+
+    '<span><b>'+played.filter(function(g){return pts(g)>=20;}).length+'</b> 20-point games</span>'+
+    '</div></section></div>';
+
+  html += '<section class="hp-panel"><div class="hp-panel-head"><h2>Shooting</h2></div><div class="hp-shoot">'+
+    shotBar("Field goals", t.fgm, t.fga)+
+    shotBar("Three-pointers", t.fg3m, t.fg3a)+
+    shotBar("Free throws", t.ftm, t.fta)+
+    '</div></section>';
+
+  var keys = ["min","pts","fgm","fga","fg3m","fg3a","ftm","fta","oreb","dreb","reb","ast","stl","blk","tov","pf"];
+  html += '<section class="hp-panel"><div class="hp-panel-head"><h2>Totals and averages</h2></div>'+
+    '<div class="hp-scroll"><table class="hp-table"><thead><tr><th class="lead"></th>'+
+    '<th>MIN</th><th>PTS</th><th>FGM</th><th>FGA</th><th>3PM</th><th>3PA</th><th>FTM</th><th>FTA</th>'+
+    '<th>OR</th><th>DR</th><th>REB</th><th>AST</th><th>STL</th><th>BLK</th><th>TO</th><th>PF</th></tr></thead><tbody>'+
+    '<tr><td class="lead">Total</td>'+ keys.map(function(k){return "<td>"+t[k]+"</td>";}).join("") +'</tr>'+
+    '<tr class="hp-avgrow"><td class="lead">Per game</td>'+
+      keys.map(function(k){return "<td>"+avg(t[k],t.gp).toFixed(1)+"</td>";}).join("") +
+    '</tr></tbody></table></div></section>';
+
+  if(ui.seasonId==="all"){
+    var rows = state.seasons.map(function(s){
+      return { s:s, t:aggregate(state.games.filter(function(g){ return g.seasonId===s.id && g.played; })) };
+    }).filter(function(r){ return r.t.gp>0; });
+    if(rows.length){
+      html += '<section class="hp-panel"><div class="hp-panel-head"><h2>Season by season</h2></div>'+
+        '<div class="hp-scroll"><table class="hp-table"><thead><tr><th class="lead">Season</th>'+
+        '<th>GP</th><th>W–L</th><th>PPG</th><th>RPG</th><th>APG</th><th>SPG</th><th>BPG</th>'+
+        '<th>FG%</th><th>3P%</th><th>FT%</th><th>PTS</th></tr></thead><tbody>';
+      rows.forEach(function(r){
+        var x=r.t;
+        html += '<tr><td class="lead">'+esc(r.s.name)+'</td><td>'+x.gp+'</td><td>'+x.w+"–"+x.l+'</td>'+
+          '<td>'+avg(x.pts,x.gp).toFixed(1)+'</td><td>'+avg(x.reb,x.gp).toFixed(1)+'</td>'+
+          '<td>'+avg(x.ast,x.gp).toFixed(1)+'</td><td>'+avg(x.stl,x.gp).toFixed(1)+'</td>'+
+          '<td>'+avg(x.blk,x.gp).toFixed(1)+'</td>'+
+          '<td>'+fmtPct(pctOf(x.fgm,x.fga))+'</td><td>'+fmtPct(pctOf(x.fg3m,x.fg3a))+'</td>'+
+          '<td>'+fmtPct(pctOf(x.ftm,x.fta))+'</td><td>'+x.pts+'</td></tr>';
+      });
+      html += '</tbody></table></div></section>';
+    }
+  }
+  return html + '</main>';
+}
+
+function nextGameHTML(g, rest){
+  var d = daysAway(g.date);
+  var when = d===null ? "Date TBD" : d===0 ? "Today" : d===1 ? "Tomorrow" : "In "+d+" days";
+  var meta = [];
+  if(g.arrive) meta.push("<span>Arrive "+esc(g.arrive)+"</span>");
+  if(g.location) meta.push("<span>"+esc(g.location)+"</span>");
+  if(g.court) meta.push("<span>"+esc(g.court)+"</span>");
+  if(g.jersey) meta.push("<span>"+esc(g.jersey)+" jersey</span>");
+  if(g.info) meta.push('<span class="hp-flag">'+esc(g.info)+"</span>");
+
+  var restHTML = "";
+  if(rest.length){
+    restHTML = '<div class="hp-next-rest"><span class="hp-eyebrow">Then</span><ul>'+
+      rest.slice(0,4).map(function(x){
+        return '<li><button data-act="open-game" data-id="'+esc(x.id)+'">'+
+          '<b>'+fmtDate(x.date)+'</b><span>'+(x.where==="home"?"vs ":"@ ")+esc(x.opponent||"TBD")+'</span>'+
+          '<em>'+esc(x.time||"")+'</em></button></li>';
+      }).join("")+'</ul></div>';
+  }
+  return '<section class="hp-next"><div class="hp-next-main">'+
+    '<span class="hp-eyebrow">Up next · '+esc(when)+'</span>'+
+    '<h2 class="hp-next-opp"><span class="hp-where">'+(g.where==="home"?"vs":"@")+'</span>'+esc(g.opponent||"TBD")+'</h2>'+
+    '<p class="hp-next-when">'+esc(fmtDateLong(g.date))+(g.time?" · "+esc(g.time):"")+'</p>'+
+    '<div class="hp-next-meta">'+meta.join("")+'</div>'+
+    '<div class="hp-next-btns">'+
+      '<button class="hp-add" data-act="log-stats" data-id="'+esc(g.id)+'">Enter stats</button>'+
+      '<button class="hp-ghostbtn" data-act="open-game" data-id="'+esc(g.id)+'">Edit details</button>'+
+    '</div></div>'+restHTML+'</section>';
+}
+
+function shotBar(label, m, a){
+  var p = pctOf(m,a);
+  return '<div class="hp-shotrow"><span class="hp-shotlab">'+label+'</span>'+
+    '<div class="hp-track"><div class="hp-fill" style="width:'+(p===null?0:Math.min(p,100))+'%"></div></div>'+
+    '<span class="hp-shotnum">'+fmtPct(p)+'%</span>'+
+    '<span class="hp-shotraw">'+m+"/"+a+'</span></div>';
+}
+
+function chartHTML(games, cat){
+  var W=640, H=180, PAD=6;
+  var vals = games.map(cat.get);
+  var max = Math.max.apply(null, [1].concat(vals));
+  var mean = vals.reduce(function(a,b){return a+b;},0) / (vals.length||1);
+  var bw = (W-PAD*2)/Math.max(games.length,1);
+  var meanY = H - (mean/max)*(H-24);
+  var bars = games.map(function(g,i){
+    var h = (cat.get(g)/max)*(H-24);
+    var x = PAD + i*bw;
+    return '<rect class="hp-bar" data-i="'+i+'" data-id="'+esc(g.id)+'" x="'+(x+bw*0.16)+'" y="'+(H-h)+
+      '" width="'+(bw*0.68)+'" height="'+Math.max(h,1)+'"><title>'+
+      esc(g.opponent||"—")+" "+fmtDate(g.date)+": "+cat.get(g)+" "+cat.label.toLowerCase()+'</title></rect>';
+  }).join("");
+  return '<div class="hp-chart" data-chart="1">'+
+    '<svg viewBox="0 0 '+W+" "+H+'" preserveAspectRatio="none" class="hp-svg" role="img" aria-label="'+
+      esc(cat.label)+' per game">'+
+      '<line class="hp-mean" x1="0" y1="'+meanY+'" x2="'+W+'" y2="'+meanY+'"></line>'+bars+'</svg>'+
+    '<div class="hp-chart-foot"><span>Avg '+mean.toFixed(1)+" "+esc(cat.label.toLowerCase())+'</span>'+
+    '<span>'+games.length+' games, oldest to newest</span></div></div>';
+}
+
+/* ---------------------------- game log ---------------------------- */
+function logHTML(played, upcoming){
+  var html = '<main class="hp-main">';
+  if(upcoming.length){
+    html += '<section class="hp-panel"><div class="hp-panel-head"><h2>Schedule</h2>'+
+      '<span class="hp-hint">'+upcoming.length+' games waiting on stats</span></div><ul class="hp-log">';
+    upcoming.forEach(function(g){
+      var bits = [g.time, g.court, g.jersey?g.jersey+" jersey":"", g.info].filter(Boolean);
+      if(ui.seasonId==="all") bits.push(seasonNameOf(g.seasonId));
+      html += '<li class="hp-logitem"><div class="hp-schedrow">'+
+        '<span class="hp-logdate">'+fmtDate(g.date)+'</span>'+
+        '<span class="hp-logopp"><span class="hp-where">'+(g.where==="home"?"vs":"@")+'</span>'+
+          esc(g.opponent||"TBD")+'<em class="hp-seasontag">'+esc(bits.join(" · "))+'</em></span>'+
+        '<span class="hp-schedbtns">'+
+          '<button class="hp-add sm" data-act="log-stats" data-id="'+esc(g.id)+'">Enter stats</button>'+
+          '<button class="hp-ghostbtn sm" data-act="open-game" data-id="'+esc(g.id)+'">Edit</button>'+
+        '</span></div></li>';
+    });
+    html += '</ul></section>';
+  }
+
+  html += '<section class="hp-panel"><div class="hp-panel-head"><h2>Played</h2>'+
+    '<span class="hp-hint">Tap a game for the full line</span></div>';
+  if(!played.length){
+    html += '<p class="hp-hint">Nothing logged yet.</p></section></main>';
+    return html;
+  }
+  html += '<ul class="hp-log">';
+  played.forEach(function(g){
+    var ts = g.teamScore===""?null:n(g.teamScore);
+    var os = g.oppScore===""?null:n(g.oppScore);
+    var res = (ts===null||os===null) ? null : (ts>os?"W":(ts<os?"L":"T"));
+    var open = ui.openLog===g.id;
+    html += '<li class="hp-logitem'+(open?" open":"")+'">'+
+      '<button class="hp-logrow" data-act="toggle-log" data-id="'+esc(g.id)+'">'+
+      '<span class="hp-logdate">'+fmtDate(g.date)+'</span>'+
+      '<span class="hp-logopp"><span class="hp-where">'+(g.where==="home"?"vs":"@")+'</span>'+
+        esc(g.opponent||"Opponent")+
+        (ui.seasonId==="all"?'<em class="hp-seasontag">'+esc(seasonNameOf(g.seasonId))+'</em>':'')+'</span>'+
+      (res?'<span class="hp-res '+res+'">'+res+" "+ts+"–"+os+'</span>':'')+
+      '<span class="hp-logline"><b>'+pts(g)+'</b> pts · <b>'+reb(g)+'</b> reb · <b>'+n(g.ast)+'</b> ast</span>'+
+      '</button>';
+    if(open){
+      html += '<div class="hp-logdetail"><div class="hp-scroll"><table class="hp-table"><thead><tr>'+
+        '<th>MIN</th><th>PTS</th><th>FG</th><th>3PT</th><th>FT</th><th>OR</th><th>DR</th><th>REB</th>'+
+        '<th>AST</th><th>STL</th><th>BLK</th><th>TO</th><th>PF</th></tr></thead><tbody><tr>'+
+        '<td>'+n(g.min)+'</td><td>'+pts(g)+'</td><td>'+fgm(g)+"/"+fga(g)+'</td>'+
+        '<td>'+n(g.fg3m)+"/"+n(g.fg3a)+'</td><td>'+n(g.ftm)+"/"+n(g.fta)+'</td>'+
+        '<td>'+n(g.oreb)+'</td><td>'+n(g.dreb)+'</td><td>'+reb(g)+'</td><td>'+n(g.ast)+'</td>'+
+        '<td>'+n(g.stl)+'</td><td>'+n(g.blk)+'</td><td>'+n(g.tov)+'</td><td>'+n(g.pf)+'</td>'+
+        '</tr></tbody></table></div>'+
+        (g.notes?'<p class="hp-notes">'+esc(g.notes)+'</p>':'')+
+        '<button class="hp-ghostbtn" data-act="open-game" data-id="'+esc(g.id)+'">Edit this game</button></div>';
+    }
+    html += '</li>';
+  });
+  return html + '</ul></section></main>';
+}
+
+/* ============================ events ============================ */
+app.addEventListener("click", function(e){
+  var el = e.target.closest("[data-act]");
+  if(!el) return;
+  var act = el.getAttribute("data-act");
+  var id = el.getAttribute("data-id");
+
+  if(act==="view"){ ui.view = el.getAttribute("data-view"); render(); }
+  else if(act==="settings"){ openSettings(); }
+  else if(act==="season-new"){ openSeasonModal({mode:"new"}); }
+  else if(act==="season-edit"){ openSeasonModal({mode:"edit", id:ui.seasonId, name:seasonNameOf(ui.seasonId)}); }
+  else if(act==="import"){ openImport(); }
+  else if(act==="seed"){ seedRockets(); }
+  else if(act==="game-new"){ newGame(); }
+  else if(act==="signout"){ signOut(); }
+  else if(act==="open-game"){ var g=gameById(id); if(g) openGameForm(g,false); }
+  else if(act==="log-stats"){ var g2=gameById(id); if(g2) openGameForm(Object.assign({},g2,{played:true}),false); }
+  else if(act==="toggle-log"){ ui.openLog = (ui.openLog===id?null:id); render(); }
+});
+
+app.addEventListener("change", function(e){
+  var el = e.target.closest("[data-act]");
+  if(!el) return;
+  var act = el.getAttribute("data-act");
+  if(act==="season-pick"){ ui.seasonId = el.value; ui.openLog=null; render(); }
+  else if(act==="chart-stat"){ ui.chartStat = el.value; render(); }
+});
+
+app.addEventListener("mouseover", function(e){
+  var bar = e.target.closest(".hp-bar");
+  if(!bar) return;
+  var chart = bar.closest(".hp-chart");
+  var g = gameById(bar.getAttribute("data-id"));
+  var cat = CHART_STATS.filter(function(c){return c.key===ui.chartStat;})[0];
+  if(!g||!chart) return;
+  var total = chart.querySelectorAll(".hp-bar").length;
+  var i = parseInt(bar.getAttribute("data-i"),10);
+  var tip = document.createElement("div");
+  tip.className = "hp-tip";
+  tip.style.left = (((i+0.5)/total)*100)+"%";
+  tip.innerHTML = "<b>"+cat.get(g)+"</b> "+esc(cat.label.toLowerCase())+
+    "<span>vs "+esc(g.opponent||"—")+" · "+fmtDate(g.date)+"</span>";
+  chart.appendChild(tip);
+  bar.addEventListener("mouseleave", function(){ tip.remove(); }, {once:true});
+});
+app.addEventListener("click", function(e){
+  var bar = e.target.closest(".hp-bar");
+  if(bar){ var g = gameById(bar.getAttribute("data-id")); if(g) openGameForm(g,false); }
+});
+
+/* ============================ actions ============================ */
+function toast(msg){
+  var old = document.querySelector(".hp-toast");
+  if(old) old.remove();
+  var el = document.createElement("div");
+  el.className = "hp-toast";
+  el.textContent = msg;
+  document.body.appendChild(el);
+  setTimeout(function(){ el.remove(); }, 3600);
+}
+
+function newGame(){
+  var sid = ui.seasonId;
+  if(sid==="all") sid = state.seasons.length ? state.seasons[state.seasons.length-1].id : null;
+  if(!sid){ openSeasonModal({mode:"new", thenAddGame:true}); return; }
+  openGameForm(Object.assign({}, BLANK, {id:uid(), seasonId:sid, date:todayISO()}), true);
+}
+
+function saveGame(g){
+  var i = state.games.findIndex(function(x){return x.id===g.id;});
+  var isNew = i===-1;
+  if(isNew) state.games.push(g); else state.games[i]=g;
+  closeModal(); render();
+  toast(isNew ? "Game saved." : "Game updated.");
+  push("saveGame", g);
+}
+function deleteGame(id){
+  state.games = state.games.filter(function(g){return g.id!==id;});
+  closeModal(); render(); toast("Game deleted.");
+  push("deleteGame", {id:id});
+}
+function addSeason(name){
+  var s = {id:uid(), name:name};
+  state.seasons.push(s);
+  ui.seasonId = s.id;
+  push("addSeason", s);
+  return s;
+}
+function seedRockets(){
+  var s = {id:uid(), name:ROCKETS.season};
+  state.seasons.push(s);
+  ui.seasonId = s.id;
+  var today = todayISO();
+  var built = ROCKETS.games.map(function(r){
+    return Object.assign({}, BLANK, {
+      id:uid(), seasonId:s.id, date:r[0], opponent:r[1], where:r[2], time:r[3], arrive:r[4],
+      court:r[5], jersey:r[6], info:r[7], location:ROCKETS.location, played: r[0] < today
+    });
+  });
+  built.forEach(function(g){ state.games.push(g); });
+  if(!state.player.team) state.player.team = ROCKETS.team;
+  render();
+  toast("Rockets schedule loaded.");
+  push("addSeason", s)
+    .then(function(){ return push("saveGames", {games:built}); })
+    .then(function(){ if(state.player.team===ROCKETS.team) return push("savePlayer", state.player); });
+}
+
+function signOut(){
+  api("/api/auth", {action:"logout"}).then(function(){ window.location.reload(); });
+}
+
+/* ============================ modals ============================ */
+function closeModal(){ modals.innerHTML = ""; }
+
+function overlay(inner){
+  var wrap = document.createElement("div");
+  wrap.className = "hp-overlay";
+  wrap.innerHTML = inner;
+  wrap.addEventListener("mousedown", function(e){ if(e.target===wrap) closeModal(); });
+  modals.innerHTML = "";
+  modals.appendChild(wrap);
+  return wrap;
+}
+
+/* ---- game form ---- */
+function openGameForm(game, isNew){
+  var f = Object.assign({}, game);
+  var seasonOpts = state.seasons.map(function(s){
+    return '<option value="'+esc(s.id)+'"'+(s.id===f.seasonId?" selected":"")+'>'+esc(s.name)+'</option>';
+  }).join("");
+
+  function fieldText(key, label, ph, type){
+    return '<label class="hp-field"><span>'+label+'</span><input type="'+(type||"text")+'" '+
+      (type==="number"?'inputmode="numeric" ':'')+
+      'data-f="'+key+'" placeholder="'+esc(ph||"")+'" value="'+esc(f[key])+'"></label>';
+  }
+  function shotEntry(label, mk, ak){
+    return '<div class="hp-shotentry"><div class="hp-shotentry-head"><span>'+label+'</span>'+
+      '<b data-readout="'+mk+'">'+n(f[mk])+"/"+n(f[ak])+'</b></div>'+
+      '<div class="hp-shotbtns">'+
+        '<button class="hp-make" data-make="'+mk+'" data-att="'+ak+'">Make</button>'+
+        '<button class="hp-miss" data-att="'+ak+'" data-pair="'+mk+'">Miss</button></div>'+
+      '<div class="hp-shotinputs">'+
+        '<label><span>Made</span><input type="number" inputmode="numeric" data-f="'+mk+'" value="'+n(f[mk])+'"></label>'+
+        '<label><span>Attempted</span><input type="number" inputmode="numeric" data-f="'+ak+'" value="'+n(f[ak])+'"></label>'+
+      '</div></div>';
+  }
+  function stepper(key, label){
+    return '<div class="hp-stepper"><span class="hp-steplab">'+label+'</span><div class="hp-steprow">'+
+      '<button data-bump="'+key+'" data-d="-1" aria-label="Subtract one '+label+'">−</button>'+
+      '<input type="number" inputmode="numeric" data-f="'+key+'" value="'+n(f[key])+'">'+
+      '<button data-bump="'+key+'" data-d="1" aria-label="Add one '+label+'">+</button></div></div>';
+  }
+
+  var statsHTML =
+    '<h3 class="hp-sub">Score</h3><div class="hp-fieldgrid">'+
+      fieldText("teamScore","Team score","","number")+
+      fieldText("oppScore","Opponent score","","number")+
+      fieldText("min","Minutes","","number")+
+    '</div>'+
+    '<h3 class="hp-sub">Shooting</h3>'+
+    '<p class="hp-hint">Make adds one to both made and attempted. Miss adds an attempt only.</p>'+
+    '<div class="hp-shotgrid">'+
+      shotEntry("2-pointers","fg2m","fg2a")+
+      shotEntry("3-pointers","fg3m","fg3a")+
+      shotEntry("Free throws","ftm","fta")+
+    '</div>'+
+    '<h3 class="hp-sub">Everything else</h3><div class="hp-stepgrid">'+
+      stepper("oreb","Off. rebounds")+stepper("dreb","Def. rebounds")+stepper("ast","Assists")+
+      stepper("stl","Steals")+stepper("blk","Blocks")+stepper("tov","Turnovers")+stepper("pf","Fouls")+
+    '</div>';
+
+  var html = '<div class="hp-sheet" role="dialog" aria-label="Game entry">'+
+    '<div class="hp-sheet-head"><h2>'+(isNew?"New game":(f.played?"Game stats":"Scheduled game"))+'</h2>'+
+    '<div class="hp-livepts" data-livepts style="'+(f.played?"":"display:none")+'"><span>'+pts(f)+'</span> pts</div>'+
+    '<button class="hp-x" data-close aria-label="Close">✕</button></div>'+
+    '<div class="hp-sheet-body">'+
+      '<div class="hp-fieldgrid">'+
+        '<label class="hp-field"><span>Date</span><input type="date" data-f="date" value="'+esc(f.date)+'"></label>'+
+        fieldText("opponent","Opponent","Team name")+
+        '<label class="hp-field"><span>Season</span><select data-f="seasonId">'+seasonOpts+'</select></label>'+
+        '<label class="hp-field"><span>Home or away</span><select data-f="where">'+
+          '<option value="home"'+(f.where==="home"?" selected":"")+'>Home</option>'+
+          '<option value="away"'+(f.where==="away"?" selected":"")+'>Away</option></select></label>'+
+        fieldText("time","Game time","4:45 PM")+
+        fieldText("arrive","Arrive by","4:15 PM")+
+        fieldText("location","Location","")+
+        fieldText("court","Court or field","Court 2")+
+        fieldText("jersey","Jersey","White")+
+        fieldText("info","Game note","Opening Day")+
+      '</div>'+
+      '<label class="hp-toggle"><input type="checkbox" data-f="played"'+(f.played?" checked":"")+'>'+
+        '<span>This game has been played — count it in the stats</span></label>'+
+      '<div data-statsblock style="'+(f.played?"":"display:none")+'" class="hp-main">'+statsHTML+'</div>'+
+      '<label class="hp-field full"><span>Notes</span><textarea rows="2" data-f="notes" '+
+        'placeholder="How he played, what to work on">'+esc(f.notes)+'</textarea></label>'+
+    '</div>'+
+    '<div class="hp-sheet-foot">'+
+      (isNew?"":'<button class="hp-linkbtn danger" data-del>Delete game</button>')+
+      '<div class="hp-foot-actions"><button class="hp-ghostbtn" data-close>Cancel</button>'+
+      '<button class="hp-add" data-save>Save game</button></div>'+
+    '</div></div>';
+
+  var wrap = overlay(html);
+  var sheet = wrap.querySelector(".hp-sheet");
+
+  function refreshPoints(){
+    sheet.querySelector("[data-livepts] span").textContent = pts(f);
+  }
+  function refreshShot(mk, ak){
+    var out = sheet.querySelector('[data-readout="'+mk+'"]');
+    if(out) out.textContent = n(f[mk])+"/"+n(f[ak]);
+    var mi = sheet.querySelector('input[data-f="'+mk+'"]');
+    var ai = sheet.querySelector('input[data-f="'+ak+'"]');
+    if(mi) mi.value = n(f[mk]);
+    if(ai) ai.value = n(f[ak]);
+    refreshPoints();
+  }
+
+  sheet.addEventListener("input", function(e){
+    var el = e.target.closest("[data-f]");
+    if(!el) return;
+    var key = el.getAttribute("data-f");
+    if(el.type==="checkbox"){
+      f[key] = el.checked;
+      sheet.querySelector("[data-statsblock]").style.display = el.checked ? "" : "none";
+      sheet.querySelector("[data-livepts]").style.display = el.checked ? "" : "none";
+    } else if(el.type==="number"){
+      f[key] = el.value==="" ? "" : Math.max(0, n(el.value));
+      refreshPoints();
+    } else {
+      f[key] = el.value;
+    }
+  });
+  sheet.addEventListener("change", function(e){
+    var el = e.target.closest("select[data-f]");
+    if(el) f[el.getAttribute("data-f")] = el.value;
+  });
+
+  sheet.addEventListener("click", function(e){
+    var mk = e.target.closest("[data-make]");
+    if(mk){
+      var m = mk.getAttribute("data-make"), a = mk.getAttribute("data-att");
+      f[m] = n(f[m])+1; f[a] = n(f[a])+1; refreshShot(m,a); return;
+    }
+    var ms = e.target.closest("[data-att][data-pair]");
+    if(ms){
+      var a2 = ms.getAttribute("data-att"), m2 = ms.getAttribute("data-pair");
+      f[a2] = n(f[a2])+1; refreshShot(m2,a2); return;
+    }
+    var bump = e.target.closest("[data-bump]");
+    if(bump){
+      var k = bump.getAttribute("data-bump");
+      f[k] = Math.max(0, n(f[k]) + parseInt(bump.getAttribute("data-d"),10));
+      sheet.querySelector('input[data-f="'+k+'"]').value = f[k];
+      return;
+    }
+    if(e.target.closest("[data-close]")){ closeModal(); return; }
+    if(e.target.closest("[data-save]")){ saveGame(f); return; }
+    if(e.target.closest("[data-del]")){
+      sheet.querySelector("[data-del]").outerHTML =
+        '<span class="hp-confirm">Delete this game?'+
+        '<button class="hp-danger" data-delyes>Yes, delete</button>'+
+        '<button class="hp-ghostbtn" data-delno>Keep it</button></span>';
+      return;
+    }
+    if(e.target.closest("[data-delyes]")){ deleteGame(f.id); return; }
+    if(e.target.closest("[data-delno]")){ openGameForm(f, isNew); return; }
+  });
+}
+
+/* ---- season modal ---- */
+function openSeasonModal(st){
+  var isEdit = st.mode==="edit";
+  var count = state.games.filter(function(g){return g.seasonId===st.id;}).length;
+  var html = '<div class="hp-modal" role="dialog" aria-label="Season">'+
+    '<h2>'+(isEdit?"Manage season":"New season")+'</h2>'+
+    '<label class="hp-field full"><span>Season name</span>'+
+    '<input type="text" data-name placeholder="2026 Summer · JR04 Rockets" value="'+esc(isEdit?st.name:"")+'"></label>'+
+    '<div class="hp-modal-foot">'+
+      (isEdit?'<button class="hp-linkbtn danger" data-del>Delete season</button>':'')+
+      '<div class="hp-foot-actions"><button class="hp-ghostbtn" data-close>Cancel</button>'+
+      '<button class="hp-add" data-save>'+(isEdit?"Save name":"Start season")+'</button></div>'+
+    '</div></div>';
+  var wrap = overlay(html);
+  var box = wrap.querySelector(".hp-modal");
+  var input = box.querySelector("[data-name]");
+  input.focus();
+
+  function submit(){
+    var name = input.value.trim();
+    if(!name) return;
+    if(isEdit){
+      state.seasons = state.seasons.map(function(s){ return s.id===st.id ? {id:s.id, name:name} : s; });
+      closeModal(); render();
+      push("renameSeason", {id:st.id, name:name});
+    } else {
+      var s = addSeason(name);
+      closeModal(); render();
+      if(st.thenAddGame) openGameForm(Object.assign({}, BLANK, {id:uid(), seasonId:s.id, date:todayISO()}), true);
+    }
+  }
+  input.addEventListener("keydown", function(e){ if(e.key==="Enter") submit(); });
+  box.addEventListener("click", function(e){
+    if(e.target.closest("[data-close]")) closeModal();
+    else if(e.target.closest("[data-save]")) submit();
+    else if(e.target.closest("[data-del]")){
+      box.querySelector("[data-del]").outerHTML =
+        '<span class="hp-confirm">Delete season and its '+count+' '+(count===1?"game":"games")+'?'+
+        '<button class="hp-danger" data-delyes>Yes, delete</button>'+
+        '<button class="hp-ghostbtn" data-close>Keep it</button></span>';
+    }
+    else if(e.target.closest("[data-delyes]")){
+      state.seasons = state.seasons.filter(function(s){return s.id!==st.id;});
+      state.games = state.games.filter(function(g){return g.seasonId!==st.id;});
+      ui.seasonId = "all";
+      closeModal(); render(); toast("Season and its games deleted.");
+      push("deleteSeason", {id:st.id});
+    }
+  });
+}
+
+/* ---- settings ---- */
+function openSettings(){
+  var p = state.player;
+  var html = '<div class="hp-modal" role="dialog" aria-label="Settings">'+
+    '<h2>Player and backup</h2>'+
+    '<div class="hp-fieldgrid">'+
+      '<label class="hp-field"><span>Player name</span><input type="text" data-p="name" value="'+esc(p.name)+'"></label>'+
+      '<label class="hp-field"><span>Team</span><input type="text" data-p="team" value="'+esc(p.team)+'"></label>'+
+      '<label class="hp-field"><span>Jersey number</span><input type="text" maxlength="3" data-p="number" value="'+esc(p.number)+'"></label>'+
+    '</div>'+
+    '<p class="hp-hint">Stats live in the database, so every device sees the same numbers. '+
+    'Download a copy any time, or restore one to bring a season over from another version of this app.</p>'+
+    '<div class="hp-backup">'+
+      '<button class="hp-ghostbtn" data-export>Download backup</button>'+
+      '<button class="hp-ghostbtn" data-restore>Restore from file</button>'+
+      '<input type="file" accept="application/json" data-file style="display:none">'+
+    '</div>'+
+    '<div class="hp-modal-foot"><div class="hp-foot-actions">'+
+      '<button class="hp-ghostbtn" data-close>Cancel</button>'+
+      '<button class="hp-add" data-save>Save</button></div></div></div>';
+  var wrap = overlay(html);
+  var box = wrap.querySelector(".hp-modal");
+  var draft = Object.assign({}, p);
+
+  box.addEventListener("input", function(e){
+    var el = e.target.closest("[data-p]");
+    if(el) draft[el.getAttribute("data-p")] = el.value;
+  });
+  box.addEventListener("change", function(e){
+    var file = e.target.closest("[data-file]");
+    if(file && file.files[0]) restoreFile(file.files[0]);
+  });
+  box.addEventListener("click", function(e){
+    if(e.target.closest("[data-close]")) closeModal();
+    else if(e.target.closest("[data-save]")){
+      state.player = draft; closeModal(); render(); push("savePlayer", draft);
+    }
+    else if(e.target.closest("[data-export]")) exportBackup();
+    else if(e.target.closest("[data-restore]")) box.querySelector("[data-file]").click();
+  });
+}
+
+function exportBackup(){
+  var blob = new Blob([JSON.stringify({v:1, player:state.player, seasons:state.seasons, games:state.games}, null, 2)],
+    {type:"application/json"});
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = (state.player.name||"player").replace(/\s+/g,"-").toLowerCase()+"-stats.json";
+  document.body.appendChild(a); a.click(); a.remove();
+  URL.revokeObjectURL(a.href);
+}
+
+/* Restoring replaces everything in the database, so it asks first. */
+function restoreFile(file){
+  var r = new FileReader();
+  r.onload = function(){
+    var d;
+    try{
+      d = JSON.parse(r.result);
+      if(!Array.isArray(d.games) || !Array.isArray(d.seasons)) throw new Error("bad");
+    }catch(err){ toast("That file isn't a stats backup."); return; }
+
+    var count = d.games.length;
+    var html = '<div class="hp-modal" role="dialog" aria-label="Restore backup">'+
+      '<h2>Restore backup</h2>'+
+      '<p class="hp-hint">This replaces everything in the database with the '+count+' '+
+      (count===1?"game":"games")+' in that file. Anything currently saved is gone.</p>'+
+      '<div class="hp-modal-foot"><div class="hp-foot-actions">'+
+        '<button class="hp-ghostbtn" data-close>Cancel</button>'+
+        '<button class="hp-danger" data-go>Replace everything</button></div></div></div>';
+    var wrap = overlay(html);
+    wrap.querySelector(".hp-modal").addEventListener("click", function(e){
+      if(e.target.closest("[data-close]")) closeModal();
+      else if(e.target.closest("[data-go]")){
+        closeModal();
+        toast("Restoring…");
+        api("/api/save", {action:"restore", payload:d})
+          .then(function(){ return loadState(); })
+          .then(function(){ toast("Backup restored."); })
+          .catch(function(e2){ toast("Restore failed: "+e2.message); });
+      }
+    });
+  };
+  r.readAsText(file);
+}
+
+/* ---- upload schedule ---- */
+function openImport(){
+  var st = { tab:"file", file:null, rows:null, team:"", busy:false, error:"", suggested:"" };
+
+  function draw(){
+    var body;
+    if(!st.rows){
+      body = '<p class="hp-hint">Pick a photo, screenshot, or PDF of the team schedule. Every row becomes a '+
+        'game on the season with its date, opponent, home or away, time, court and jersey color filled in. '+
+        'You check the rows before anything is added.</p>'+
+        '<div class="hp-tabs sub">'+
+          '<button class="hp-tab'+(st.tab==="file"?" on":"")+'" data-tab="file">Upload file</button>'+
+          '<button class="hp-tab'+(st.tab==="text"?" on":"")+'" data-tab="text">Paste text</button></div>'+
+        (st.tab==="file"
+          ? '<div class="hp-drop" data-drop>'+(st.file?"<b>"+esc(st.file.name)+"</b>":
+              "<span>Tap to choose a photo or PDF, or drop one here</span>")+'</div>'+
+            '<input type="file" accept="image/*,application/pdf" data-file style="display:none">'
+          : '<label class="hp-field full"><span>Schedule text</span>'+
+            '<textarea rows="8" data-text placeholder="Paste rows from the league site or an email"></textarea></label>')+
+        (st.error?'<p class="hp-error">'+esc(st.error)+'</p>':'');
+    } else {
+      var seasonOpts = state.seasons.map(function(s){
+        return '<option value="'+esc(s.id)+'">'+esc(s.name)+'</option>';
+      }).join("") + '<option value="new">Start a new season</option>';
+      body = '<p class="hp-hint">Found '+st.rows.length+' games'+(st.team?" for "+esc(st.team):"")+
+        '. Uncheck anything you don\'t want, fix what\'s off, then add them.</p>'+
+        '<label class="hp-field full"><span>Location for all games</span>'+
+        '<input type="text" data-place placeholder="Paloma Valley High School"></label>'+
+        '<ul class="hp-preview">'+ st.rows.map(function(r,i){
+          return '<li'+(r.pick?"":' class="off"')+'>'+
+            '<input type="checkbox" data-r="pick" data-i="'+i+'"'+(r.pick?" checked":"")+'>'+
+            '<input type="date" data-r="date" data-i="'+i+'" value="'+esc(r.date)+'">'+
+            '<input type="text" data-r="opponent" data-i="'+i+'" placeholder="Opponent" value="'+esc(r.opponent)+'">'+
+            '<select data-r="where" data-i="'+i+'">'+
+              '<option value="home"'+(r.where==="home"?" selected":"")+'>Home</option>'+
+              '<option value="away"'+(r.where==="away"?" selected":"")+'>Away</option></select>'+
+            '<input type="text" data-r="time" data-i="'+i+'" placeholder="Time" value="'+esc(r.time)+'">'+
+            '<input type="text" data-r="jersey" data-i="'+i+'" placeholder="Jersey" value="'+esc(r.jersey)+'">'+
+            '</li>';
+        }).join("") +'</ul>'+
+        '<div class="hp-fieldgrid"><label class="hp-field"><span>Add to season</span>'+
+        '<select data-target>'+seasonOpts+'</select></label>'+
+        '<label class="hp-field" data-newname style="display:none"><span>New season name</span>'+
+        '<input type="text" data-newnameinput value="'+esc(st.suggested)+'"></label></div>';
+    }
+
+    var picked = st.rows ? st.rows.filter(function(r){return r.pick;}).length : 0;
+    var html = '<div class="hp-sheet" role="dialog" aria-label="Upload schedule">'+
+      '<div class="hp-sheet-head"><h2>Upload schedule</h2>'+
+      '<div style="margin-left:auto"><button class="hp-x" data-close aria-label="Close">✕</button></div></div>'+
+      '<div class="hp-sheet-body">'+body+'</div>'+
+      '<div class="hp-sheet-foot">'+
+        (st.rows?'<button class="hp-linkbtn" data-again>Start over</button>':'')+
+        '<div class="hp-foot-actions"><button class="hp-ghostbtn" data-close>Cancel</button>'+
+        (st.rows
+          ? '<button class="hp-add" data-add'+(picked?"":" disabled")+'>Add '+picked+' '+(picked===1?"game":"games")+'</button>'
+          : '<button class="hp-add" data-read'+(st.busy?" disabled":"")+'>'+(st.busy?"Reading…":"Read schedule")+'</button>')+
+      '</div></div></div>';
+
+    var wrap = overlay(html);
+    var sheet = wrap.querySelector(".hp-sheet");
+    var fileInput = sheet.querySelector("[data-file]");
+    var target = sheet.querySelector("[data-target]");
+
+    function syncNewName(){
+      var box = sheet.querySelector("[data-newname]");
+      if(box) box.style.display = (target.value==="new") ? "" : "none";
+    }
+    if(target){
+      if(!state.seasons.length) target.value = "new";
+      else target.value = (ui.seasonId!=="all") ? ui.seasonId : state.seasons[state.seasons.length-1].id;
+      syncNewName();
+      target.addEventListener("change", syncNewName);
+    }
+
+    sheet.addEventListener("click", function(e){
+      if(e.target.closest("[data-close]")){ closeModal(); return; }
+      var tab = e.target.closest("[data-tab]");
+      if(tab){ st.tab = tab.getAttribute("data-tab"); st.error=""; draw(); return; }
+      if(e.target.closest("[data-drop]")){ fileInput.click(); return; }
+      if(e.target.closest("[data-again]")){ st.rows=null; st.error=""; draw(); return; }
+      if(e.target.closest("[data-read]")){ doRead(sheet); return; }
+      if(e.target.closest("[data-add]")){ doAdd(sheet, target); return; }
+    });
+
+    if(fileInput){
+      fileInput.addEventListener("change", function(){
+        if(fileInput.files[0]){ st.file = fileInput.files[0]; draw(); }
+      });
+      var drop = sheet.querySelector("[data-drop]");
+      drop.addEventListener("dragover", function(e){ e.preventDefault(); });
+      drop.addEventListener("drop", function(e){
+        e.preventDefault();
+        if(e.dataTransfer.files[0]){ st.file = e.dataTransfer.files[0]; draw(); }
+      });
+    }
+
+    sheet.addEventListener("input", function(e){
+      var row = e.target.closest("[data-r]");
+      if(row){
+        var i = parseInt(row.getAttribute("data-i"),10);
+        var k = row.getAttribute("data-r");
+        st.rows[i][k] = (row.type==="checkbox") ? row.checked : row.value;
+        if(k==="pick") draw();
+        return;
+      }
+      var place = e.target.closest("[data-place]");
+      if(place) st.rows.forEach(function(r){ r.location = place.value; });
+    });
+    sheet.addEventListener("change", function(e){
+      var row = e.target.closest("select[data-r]");
+      if(row) st.rows[parseInt(row.getAttribute("data-i"),10)][row.getAttribute("data-r")] = row.value;
+    });
+  }
+
+  function doRead(sheet){
+    st.error = "";
+    var textEl = sheet.querySelector("[data-text]");
+    var text = textEl ? textEl.value : "";
+    if(st.tab==="file" && !st.file){ st.error = "Pick a schedule file first."; draw(); return; }
+    if(st.tab==="text" && !text.trim()){ st.error = "Paste the schedule text first."; draw(); return; }
+    st.busy = true; draw();
+
+    (st.tab==="file" ? prepareFile(st.file) : Promise.resolve({text:text}))
+      .then(function(payload){ return api("/api/schedule", payload); })
+      .then(function(parsed){
+        st.rows = parsed.games.map(function(g){
+          return { pick:true, date:g.date||"", opponent:g.opponent||"", where:g.where==="away"?"away":"home",
+            time:g.time||"", arrive:g.arrive||"", court:g.court||"", jersey:g.jersey||"", info:g.info||"", location:"" };
+        });
+        st.team = parsed.team || "";
+        var yr = "";
+        for(var i=0;i<st.rows.length;i++){ if(st.rows[i].date){ yr = st.rows[i].date.slice(0,4); break; } }
+        st.suggested = st.team ? ((yr?yr+" ":"")+st.team) : (yr ? yr+" Season" : "New season");
+        st.busy = false; draw();
+      })
+      .catch(function(err){
+        st.busy = false;
+        st.error = err.message || "Something went wrong reading that file.";
+        draw();
+      });
+  }
+
+  function doAdd(sheet, target){
+    var sid = target.value;
+    if(sid==="new"){
+      var nameEl = sheet.querySelector("[data-newnameinput]");
+      var s = addSeason((nameEl && nameEl.value.trim()) || "New season");
+      sid = s.id;
+    }
+    var built = st.rows.filter(function(r){return r.pick;}).map(function(r){
+      return Object.assign({}, BLANK, {
+        id:uid(), seasonId:sid, played:false, date:r.date, opponent:r.opponent, where:r.where,
+        time:r.time, arrive:r.arrive, location:r.location, court:r.court, jersey:r.jersey, info:r.info
+      });
+    });
+    built.forEach(function(g){ state.games.push(g); });
+    var setTeam = st.team && !state.player.team;
+    if(setTeam) state.player.team = st.team;
+    ui.view = "log";
+    closeModal(); render();
+    toast(built.length+" "+(built.length===1?"game":"games")+" added to the schedule.");
+    push("saveGames", {games:built}).then(function(){
+      if(setTeam) return push("savePlayer", state.player);
+    });
+  }
+
+  draw();
+}
+
+/* shrink phone photos before sending */
+function prepareFile(file){
+  var type = file.type || guessType(file.name);
+  if(type==="application/pdf"){
+    if(file.size > 4000000) return Promise.reject(new Error("That PDF is over 4 MB. Try a photo of the page instead."));
+    return toBase64(file).then(function(b64){ return {mediaType:"application/pdf", data:b64}; });
+  }
+  return createImageBitmap(file).then(function(bmp){
+    var scale = Math.min(1, 1600/Math.max(bmp.width, bmp.height));
+    var c = document.createElement("canvas");
+    c.width = Math.round(bmp.width*scale);
+    c.height = Math.round(bmp.height*scale);
+    c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+    return { mediaType:"image/jpeg", data: c.toDataURL("image/jpeg", 0.85).split(",")[1] };
+  });
+}
+function guessType(name){
+  var ext = name.split(".").pop().toLowerCase();
+  return ({jpg:"image/jpeg", jpeg:"image/jpeg", png:"image/png", webp:"image/webp",
+    gif:"image/gif", pdf:"application/pdf"})[ext] || "image/jpeg";
+}
+function toBase64(file){
+  return new Promise(function(res, rej){
+    var r = new FileReader();
+    r.onload = function(){ res(String(r.result).split(",")[1]); };
+    r.onerror = function(){ rej(new Error("Couldn't read that file.")); };
+    r.readAsDataURL(file);
+  });
+}
+
+/* ============================ sign in ============================ */
+function showLogin(message){
+  ui.ready = false;
+  modals.innerHTML = "";
+  app.innerHTML = '<div class="hp-login"><div class="hp-loginbox">'+
+    '<div class="hp-jersey">00</div>'+
+    '<h1 class="hp-name">Basketball stats</h1>'+
+    '<p class="hp-hint">'+esc(message || "Enter the passcode to see the book.")+'</p>'+
+    '<label class="hp-field full"><span>Passcode</span><input type="password" data-pass></label>'+
+    '<p class="hp-error" data-loginerror style="display:none"></p>'+
+    '<button class="hp-add lg" data-signin>Sign in</button>'+
+    '</div></div>';
+  var input = app.querySelector("[data-pass]");
+  var err = app.querySelector("[data-loginerror]");
+  var btn = app.querySelector("[data-signin]");
+  input.focus();
+
+  function submit(){
+    var pass = input.value;
+    if(!pass) return;
+    btn.disabled = true; btn.textContent = "Checking…";
+    api("/api/auth", {action:"login", passcode:pass})
+      .then(function(){ return loadState(); })
+      .catch(function(e){
+        err.textContent = e.message;
+        err.style.display = "";
+        btn.disabled = false; btn.textContent = "Sign in";
+      });
+  }
+  input.addEventListener("keydown", function(e){ if(e.key==="Enter") submit(); });
+  btn.addEventListener("click", submit);
+}
+
+function showBlocked(message){
+  ui.ready = false;
+  app.innerHTML = '<div class="hp-empty"><p class="hp-empty-title">Can\'t reach the stats</p>'+
+    '<p class="hp-empty-sub">'+esc(message)+'</p>'+
+    '<button class="hp-add" data-retry>Try again</button></div>';
+  app.querySelector("[data-retry]").addEventListener("click", boot);
+}
+
+/* ============================ go ============================ */
+document.addEventListener("keydown", function(e){ if(e.key==="Escape") closeModal(); });
+
+function boot(){
+  app.innerHTML = '<div class="hp-loading">Loading the book…</div>';
+  loadState().catch(function(e){
+    if(e.status===401) showLogin();
+    else showBlocked(e.message || "The server didn't respond.");
+  });
+}
+boot();
+
+</script>
+</body>
+</html>
